@@ -1,0 +1,15 @@
+{
+  "name": "Skillspace - After School Activities",
+  "short_name": "Skillspace",
+  "description": "Explore after-school classes and activities",
+  "icons": [
+    {
+      "src": "image/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "background_color": "#0c655d"
+}
